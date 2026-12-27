@@ -18,6 +18,8 @@
 			// No need for a file_selector separate from the main selector.
 			"selector": "text.html.markdown",
 			"except_selector": "markup.raw",
+			// Detect simple, multiline and grid tables before trying the pipe patterns.
+			"pandoc_tables": true,
 			// These patterns match both "bordered" and "borderless" Markdown tables.
 			// See the README for override patterns if you only want to match on bordered tables.
 			"patterns": [

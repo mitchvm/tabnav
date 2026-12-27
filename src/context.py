@@ -1,5 +1,6 @@
 from TabNav.src.enum import capture_levels
 from TabNav.src.parsing import RowParser
+from TabNav.src.pandoc import PandocTableParser
 from TabNav.src.util import get_logger, get_merged_context_configs, score_tabnav_selectors
 import itertools
 import re
@@ -40,6 +41,8 @@ def get_current_context(view, context_key=None, capture_level=None):
 		patterns = context_config.get('patterns', None)
 		capture_level = _get_current_capture_level(view, context_config)
 		context = TabnavContext(patterns, capture_level)
+		if context_config.get('pandoc_tables', False):
+			context.parsers.insert(0, PandocTableParser(view, capture_level))
 	if context is not None:
 		context._selector = context_config.get('selector', None)
 		context._except_selector = context_config.get('except_selector', None)

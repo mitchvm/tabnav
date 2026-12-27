@@ -6,7 +6,7 @@
 
 TabNav is a Sublime Text plugin for keyboard navigation of tabular text data. Quickly move and select "cells" of text in the following formats, without taking your hands off the keyboard:
 
-* Markdown pipe tables
+* Markdown pipe tables and Pandoc simple, multiline and grid tables
 * Org Mode tables
 * Textile tables
 * CSV files
@@ -186,7 +186,13 @@ TabNav operates on the concept of "contexts", which define how it identifies tab
 
 ### Markdown
 
-TabNav is enabled by default in Markdown documents. Only "pipe" style tables are supported. Other styles of Markdown tables are not currently supported.
+TabNav is enabled by default in Markdown documents. It supports pipe tables and [Pandoc](https://pandoc.org/MANUAL.html#tables) simple, multiline and grid tables.
+
+For simple and multiline tables, TabNav uses the runs of dashes in the column divider to locate each cell. For grid tables, it uses the intersections on the borders. A vertical bar within a grid cell stays part of its text.
+
+Navigation follows physical lines. For example, moving down in a multiline cell visits its continuation line before the next row. The default capture level skips separator lines. Merged cells are not treated as one selection across multiple lines.
+
+To use only the pipe patterns, set `"pandoc_tables": false` under `user_contexts.markdown`.
 
 Some flavours of Markdown support "borderless" tables, where pipes are not required on the outer edges of the table. For example, this is a valid table:
 
@@ -324,6 +330,7 @@ To override a default context's setting, you only need to provide the path to th
   {
 	"markdown":
 	{
+	  "pandoc_tables": false,
 	  "patterns": [
 		{
 		  "line": "^(?P<table>(\\|\\s*[:-]+\\s*(?=\\|))+\\|)$",
