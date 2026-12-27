@@ -1,0 +1,263 @@
+[
+	{
+		"id": "PD01",
+		"command": "tabnav_select",
+		"args": {"scope": "cell"},
+		"file": "markdown08_pandoc.md",
+		"description": "Simple table, select a cell",
+		"initial_selections": [{"a": 39, "b": 39}],
+		"expected_selections": [{"a": 38, "b": 43}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD02",
+		"command": "tabnav_move",
+		"args": {"scope": "column"},
+		"file": "markdown08_pandoc.md",
+		"description": "Simple table, move down past the ruler",
+		"initial_selections": [{"a": 8, "b": 13}],
+		"expected_selections": [{"a": 36, "b": 37}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD03",
+		"command": "tabnav_select",
+		"args": {"scope": "column"},
+		"file": "markdown08_pandoc.md",
+		"description": "Simple table, select the last column",
+		"initial_selections": [{"a": 9, "b": 9}],
+		"expected_selections": [{"a": 8, "b": 13}, {"a": 36, "b": 37}, {"a": 46, "b": 48}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD04",
+		"command": "tabnav_move",
+		"args": {"scope": "row"},
+		"file": "markdown08_pandoc.md",
+		"description": "Simple table, move to last cell",
+		"initial_selections": [{"a": 38, "b": 43}],
+		"expected_selections": [{"a": 46, "b": 48}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD05",
+		"command": "tabnav_select",
+		"args": {"scope": "cell"},
+		"file": "markdown08_pandoc.md",
+		"description": "Simple table, keep padding inside a column",
+		"initial_selections": [{"a": 29, "b": 29}],
+		"expected_selections": [{"a": 28, "b": 35}],
+		"view_settings": {"tabnav.capture_level": "content"}
+	},
+	{
+		"id": "PD06",
+		"command": "tabnav_select",
+		"args": {"scope": "cell"},
+		"file": "markdown08_pandoc.md",
+		"description": "Multiline table, keep columns on a continuation line",
+		"initial_selections": [{"a": 140, "b": 140}],
+		"expected_selections": [{"a": 139, "b": 148}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD07",
+		"command": "tabnav_move",
+		"args": {"scope": "column"},
+		"file": "markdown08_pandoc.md",
+		"description": "Multiline table, skip a blank line",
+		"initial_selections": [{"a": 139, "b": 148}],
+		"expected_selections": [{"a": 158, "b": 164}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD08",
+		"command": "tabnav_move",
+		"args": {"scope": "column", "forward": false},
+		"file": "markdown08_pandoc.md",
+		"description": "Multiline table, move up past a blank line",
+		"initial_selections": [{"a": 158, "b": 164}],
+		"expected_selections": [{"a": 139, "b": 148}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD09",
+		"command": "tabnav_select",
+		"args": {"scope": "column"},
+		"file": "markdown08_pandoc.md",
+		"description": "Multiline table, select the column from the last row",
+		"initial_selections": [{"a": 159, "b": 159}],
+		"expected_selections": [{"a": 77, "b": 81}, {"a": 90, "b": 97}, {"a": 125, "b": 130}, {"a": 139, "b": 148}, {"a": 158, "b": 164}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD10",
+		"command": "tabnav_move",
+		"args": {"scope": "column"},
+		"file": "markdown08_pandoc.md",
+		"description": "Grid table, skip the header rule",
+		"initial_selections": [{"a": 211, "b": 215}],
+		"expected_selections": [{"a": 245, "b": 250}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD11",
+		"command": "tabnav_select",
+		"args": {"scope": "cell"},
+		"file": "markdown08_pandoc.md",
+		"description": "Grid table, select text containing a pipe",
+		"initial_selections": [{"a": 248, "b": 248}],
+		"expected_selections": [{"a": 245, "b": 250}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD12",
+		"command": "tabnav_move",
+		"args": {"scope": "column", "forward": false},
+		"file": "markdown08_pandoc.md",
+		"description": "Grid table, move up past a border",
+		"initial_selections": [{"a": 272, "b": 275}],
+		"expected_selections": [{"a": 238, "b": 241}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD13",
+		"command": "tabnav_select",
+		"args": {"scope": "cell"},
+		"file": "markdown08_pandoc.md",
+		"description": "Grid table, include the leading delimiter",
+		"initial_selections": [{"a": 239, "b": 239}],
+		"expected_selections": [{"a": 236, "b": 243}],
+		"view_settings": {"tabnav.capture_level": "cell"}
+	},
+	{
+		"id": "PD14",
+		"command": "tabnav_select",
+		"args": {"scope": "column"},
+		"file": "markdown08_pandoc.md",
+		"description": "Simple table without headers",
+		"initial_selections": [{"a": 328, "b": 328}],
+		"expected_selections": [{"a": 317, "b": 320}, {"a": 327, "b": 331}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD15",
+		"command": "tabnav_select",
+		"args": {"scope": "column"},
+		"file": "markdown08_pandoc.md",
+		"description": "Multiline table without headers",
+		"initial_selections": [{"a": 399, "b": 399}],
+		"expected_selections": [{"a": 372, "b": 378}, {"a": 386, "b": 389}, {"a": 398, "b": 403}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD16",
+		"command": "tabnav_select",
+		"args": {"scope": "cell"},
+		"file": "markdown08_pandoc.md",
+		"description": "A horizontal rule is not a table",
+		"initial_selections": [{"a": 452, "b": 452}],
+		"expected_selections": [{"a": 452, "b": 452}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD17",
+		"command": "tabnav_select",
+		"args": {"scope": "cell"},
+		"file": "markdown08_pandoc.md",
+		"description": "Pandoc parsing disabled",
+		"initial_selections": [{"a": 39, "b": 39}],
+		"expected_selections": [{"a": 39, "b": 39}],
+		"view_settings": {"tabnav.capture_level": "trimmed"},
+		"package_settings": {"user_contexts": {"markdown": {"pandoc_tables": false}}}
+	},
+	{
+		"id": "PD18",
+		"command": "tabnav_select",
+		"args": {"scope": "cell"},
+		"file": "markdown08_pandoc.md",
+		"description": "Simple table, wide characters",
+		"initial_selections": [{"a": 506, "b": 506}],
+		"expected_selections": [{"a": 505, "b": 507}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD19",
+		"command": "tabnav_select",
+		"args": {"scope": "cell"},
+		"file": "markdown08_pandoc.md",
+		"description": "Simple table, no padding at the boundary",
+		"initial_selections": [{"a": 509, "b": 509}],
+		"expected_selections": [{"a": 508, "b": 516}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD20",
+		"command": "tabnav_select",
+		"args": {"scope": "column"},
+		"file": "markdown08_pandoc.md",
+		"description": "Grid table, wide characters",
+		"initial_selections": [{"a": 545, "b": 545}],
+		"expected_selections": [{"a": 544, "b": 549}, {"a": 576, "b": 580}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD21",
+		"command": "tabnav_select",
+		"args": {"scope": "cell"},
+		"file": "markdown08_pandoc.md",
+		"description": "Grid table, select text after a wide cell",
+		"initial_selections": [{"a": 577, "b": 577}],
+		"expected_selections": [{"a": 576, "b": 580}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD22",
+		"command": "tabnav_select",
+		"args": {"scope": "cell"},
+		"file": "markdown08_pandoc.md",
+		"description": "Multiline table, select the top rule",
+		"initial_selections": [{"a": 51, "b": 51}],
+		"expected_selections": [{"a": 50, "b": 68}],
+		"view_settings": {"tabnav.capture_level": "markup"}
+	},
+	{
+		"id": "PD23",
+		"command": "tabnav_select",
+		"args": {"scope": "table"},
+		"file": "markdown08_pandoc.md",
+		"description": "Indented table, select all cells",
+		"initial_selections": [{"a": 647, "b": 647}],
+		"expected_selections": [{"a": 604, "b": 609}, {"a": 613, "b": 617}, {"a": 637, "b": 642}, {"a": 646, "b": 650}, {"a": 653, "b": 657}, {"a": 662, "b": 666}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD24",
+		"command": "tabnav_move_end",
+		"args": {"scope": "column"},
+		"file": "markdown08_pandoc.md",
+		"description": "Indented table, jump to the last row",
+		"initial_selections": [{"a": 613, "b": 617}],
+		"expected_selections": [{"a": 662, "b": 666}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD25",
+		"command": "tabnav_select",
+		"args": {"scope": "column"},
+		"file": "markdown08_pandoc.md",
+		"description": "Grid table with alignment markers",
+		"initial_selections": [{"a": 722, "b": 722}],
+		"expected_selections": [{"a": 687, "b": 691}, {"a": 721, "b": 725}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	},
+	{
+		"id": "PD26",
+		"command": "tabnav_select",
+		"args": {"scope": "cell"},
+		"file": "markdown08_pandoc.md",
+		"description": "A fenced code block is not a table",
+		"initial_selections": [{"a": 796, "b": 796}],
+		"expected_selections": [{"a": 796, "b": 796}],
+		"view_settings": {"tabnav.capture_level": "trimmed"}
+	}
+]
